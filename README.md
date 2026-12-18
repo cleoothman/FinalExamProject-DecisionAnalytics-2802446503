@@ -12,6 +12,7 @@ The project addresses three key business questions:
 
 ## 3. Dataset
 - **Source:** Kaggle – Supermarket Sales Dataset
+- **Link Dataset:** https://www.kaggle.com/datasets/yapwh1208/supermarket-sales-data
 - **Data Period:** July 2020 – June 2023
 - **Data Focus:** Vegetable prices, sales volume, and demand.
 
